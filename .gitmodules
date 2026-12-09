@@ -1,5 +1,8 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/epic-ic/epic-ic.r-universe.dev
 	branch = HEAD
+[submodule "chronofix"]
+	path = chronofix
+	url = https://github.com/epic-ic/chronofix
+	branch = main
